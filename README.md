@@ -421,6 +421,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Tools for identity and access management. Enables user authentication, authorization.
 
+- <img src="https://entitywitness.com/favicon.ico" height="14" alt="EntityWitness Logo" /> [EntityWitness](https://github.com/Eugene9D/entitywitness-mcp) - Official-source US vendor KYB, state contractor license verification (FL DBPR, NY, TX), and US Treasury OFAC SDN sanctions screening with Ed25519 receipts.
 - <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Keycloak_Logo.png" height="14"/> [Keycloak](https://github.com/ChristophEnglisch/keycloak-model-context-protocol) - MCP server implementation for managing Keycloak users, groups, and realms using natural language queries.
 
 <br />
